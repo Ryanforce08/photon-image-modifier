@@ -6,7 +6,8 @@ dtparam=audio=on
 
 [cm3]
 dtparam=cam0_reg
-dtparam=cam0_reg_gpio=3
+# The Limelight 2 camera regulator is on GPIO 30; GPIO 3 is the shutdown pin.
+dtparam=cam0_reg_gpio=30
 dtoverlay=cm-swap-i2c0
 dtoverlay=ov5647,cam0
 
