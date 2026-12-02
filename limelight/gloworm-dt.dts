@@ -31,13 +31,13 @@
 				};
 
 				pin@p4 {
-					function = "input";
-					termination = "pull_up";
+					function = "output";
+					termination = "no_pulling";
 				};
 
 				pin@p5 {
-					function = "input";
-					termination = "pull_up";
+					function = "output";
+					termination = "no_pulling";
 				};
 
 				pin@p6 {
@@ -336,32 +336,32 @@
 					number = <0x01>;
 				};
 
-				pin_define@CAMERA_0_LED {
+				pin_define@CAMERA_1_LED {
 					type = "internal";
 					number = <0x1e>;
 				};
 
-				pin_define@CAMERA_0_SHUTDOWN {
+				pin_define@CAMERA_1_SHUTDOWN {
 					type = "internal";
 					number = <0x03>;
 				};
 
-				pin_define@CAMERA_0_UNICAM_PORT {
+				pin_define@CAMERA_1_UNICAM_PORT {
 					type = "internal";
 					number = <0x00>;
 				};
 
-				pin_define@CAMERA_0_I2C_PORT {
+				pin_define@CAMERA_1_I2C_PORT {
 					type = "internal";
 					number = <0x00>;
 				};
 
-				pin_define@CAMERA_0_SDA_PIN {
+				pin_define@CAMERA_1_SDA_PIN {
 					type = "internal";
 					number = <0x1c>;
 				};
 
-				pin_define@CAMERA_0_SCL_PIN {
+				pin_define@CAMERA_1_SCL_PIN {
 					type = "internal";
 					number = <0x1d>;
 				};
